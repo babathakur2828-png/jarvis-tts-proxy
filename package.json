@@ -1,0 +1,7 @@
+{
+  "name": "jarvis-tts-proxy",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
